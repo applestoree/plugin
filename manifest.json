@@ -1,0 +1,19 @@
+{
+  "name": "Instagram Content Promotion GPT",
+  "version": "1.0.0",
+  "description": "Modular Apple-focused Instagram content promotion instructions and knowledge.",
+  "architecture": "modular-instructions-knowledge",
+  "storage": "github",
+  "management": "hybrid",
+  "modules": [
+    "content-ideation",
+    "content-creator",
+    "visual-direction",
+    "copywriting",
+    "hashtag-research",
+    "content-calendar"
+  ],
+  "formats": ["feed", "carousel", "reels", "stories"],
+  "scope": "content-production-only",
+  "api_required": false
+}
